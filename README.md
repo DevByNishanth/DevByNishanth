@@ -10,7 +10,7 @@
 
 > **"Code is like humor. When you have to explain it, it’s bad."** — Cory House
 
-* 💻 **Currently working on:** Event management system.
+* 💻 **Currently working on:** E- Learning platoform.
 * 📚 **Learning & Exploring:** [AI/LLM Orchestration, System Architecture, RAG Systems, AI agents and Cloud infrastructure]
 * 🎯 **Goals:** Contributing to freelancing projects and software development.
 * ⚡ **Fun Fact:** I turn caffeine ☕ into clean, working code.
